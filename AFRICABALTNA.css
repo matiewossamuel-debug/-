@@ -1,0 +1,49 @@
+img{
+transition:1s;
+border-radius:20px;
+box-shadow:5px 5px 100px gray;
+border:10px;
+}
+.english {
+list-style-type:english;
+}
+.top {
+background-color:red;
+height:10%;
+}
+
+.top {
+background-color:red;
+height:10%;
+}
+
+.m{
+background-color:gold;
+:90%;
+font-family: consolas;
+font-size:c15px;
+font-style:italic;
+}
+.mycolor {
+color: blue;
+font-size:20px;
+}
+#firest{
+color:red;
+}
+p
+{
+color:green;
+}
+p:hover
+{
+color:blue;
+font-size:20px;
+}
+
+form
+{
+width:50px;
+margin:auto;
+}
+
